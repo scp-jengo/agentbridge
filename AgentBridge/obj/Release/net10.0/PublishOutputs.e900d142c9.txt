@@ -1,0 +1,16 @@
+C:\Projects\agentbridge\AgentBridge\publish\AgentBridge.exe
+C:\Projects\agentbridge\AgentBridge\publish\publish\web.config
+C:\Projects\agentbridge\AgentBridge\publish\appsettings.Development.json
+C:\Projects\agentbridge\AgentBridge\publish\appsettings.json
+C:\Projects\agentbridge\AgentBridge\publish\publish\AgentBridge.deps.json
+C:\Projects\agentbridge\AgentBridge\publish\publish\AgentBridge.runtimeconfig.json
+C:\Projects\agentbridge\AgentBridge\publish\publish\AgentBridge.staticwebassets.endpoints.json
+C:\Projects\agentbridge\AgentBridge\publish\publish\appsettings.Development.json
+C:\Projects\agentbridge\AgentBridge\publish\publish\appsettings.json
+C:\Projects\agentbridge\AgentBridge\publish\AgentBridge.dll
+C:\Projects\agentbridge\AgentBridge\publish\AgentBridge.deps.json
+C:\Projects\agentbridge\AgentBridge\publish\AgentBridge.runtimeconfig.json
+C:\Projects\agentbridge\AgentBridge\publish\AgentBridge.pdb
+C:\Projects\agentbridge\AgentBridge\publish\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\Projects\agentbridge\AgentBridge\publish\System.ServiceProcess.ServiceController.dll
+C:\Projects\agentbridge\AgentBridge\publish\runtimes\win\lib\net10.0\System.ServiceProcess.ServiceController.dll
